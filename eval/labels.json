@@ -1,0 +1,1178 @@
+{
+  "dataset_version": "1.0",
+  "note": "All 56 documents are synthetic samples generated deterministically for reproducible evaluation.",
+  "total_documents": 56,
+  "documents": [
+    {
+      "id": "eval_pdf_clean_01",
+      "file": "pdf_clean_01.pdf",
+      "file_type": "pdf",
+      "category": "digital_pdf_clean",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-2026-101",
+        "invoice_date": "2026-01-11",
+        "supplier_name": "Acme Vendor 1 Ltd",
+        "customer_name": "Care Guide Client 1",
+        "subtotal": 100.0,
+        "tax": 15.0,
+        "total": 115.0,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Consulting Package 1",
+            "quantity": 1,
+            "unit_price": 100.0,
+            "amount": 100.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "eval_pdf_clean_02",
+      "file": "pdf_clean_02.pdf",
+      "file_type": "pdf",
+      "category": "digital_pdf_clean",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-2026-102",
+        "invoice_date": "2026-01-12",
+        "supplier_name": "Acme Vendor 2 Ltd",
+        "customer_name": "Care Guide Client 2",
+        "subtotal": 200.0,
+        "tax": 30.0,
+        "total": 230.0,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Consulting Package 2",
+            "quantity": 2,
+            "unit_price": 100.0,
+            "amount": 200.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "eval_pdf_clean_03",
+      "file": "pdf_clean_03.pdf",
+      "file_type": "pdf",
+      "category": "digital_pdf_clean",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-2026-103",
+        "invoice_date": "2026-01-13",
+        "supplier_name": "Acme Vendor 3 Ltd",
+        "customer_name": "Care Guide Client 3",
+        "subtotal": 300.0,
+        "tax": 45.0,
+        "total": 345.0,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Consulting Package 3",
+            "quantity": 3,
+            "unit_price": 100.0,
+            "amount": 300.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "eval_pdf_clean_04",
+      "file": "pdf_clean_04.pdf",
+      "file_type": "pdf",
+      "category": "digital_pdf_clean",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-2026-104",
+        "invoice_date": "2026-01-14",
+        "supplier_name": "Acme Vendor 4 Ltd",
+        "customer_name": "Care Guide Client 4",
+        "subtotal": 400.0,
+        "tax": 60.0,
+        "total": 460.0,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Consulting Package 4",
+            "quantity": 4,
+            "unit_price": 100.0,
+            "amount": 400.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "eval_pdf_clean_05",
+      "file": "pdf_clean_05.pdf",
+      "file_type": "pdf",
+      "category": "digital_pdf_clean",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-2026-105",
+        "invoice_date": "2026-01-15",
+        "supplier_name": "Acme Vendor 5 Ltd",
+        "customer_name": "Care Guide Client 5",
+        "subtotal": 500.0,
+        "tax": 75.0,
+        "total": 575.0,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Consulting Package 5",
+            "quantity": 5,
+            "unit_price": 100.0,
+            "amount": 500.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "eval_pdf_clean_06",
+      "file": "pdf_clean_06.pdf",
+      "file_type": "pdf",
+      "category": "digital_pdf_clean",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-2026-106",
+        "invoice_date": "2026-01-16",
+        "supplier_name": "Acme Vendor 6 Ltd",
+        "customer_name": "Care Guide Client 6",
+        "subtotal": 600.0,
+        "tax": 90.0,
+        "total": 690.0,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Consulting Package 6",
+            "quantity": 6,
+            "unit_price": 100.0,
+            "amount": 600.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "eval_pdf_clean_07",
+      "file": "pdf_clean_07.pdf",
+      "file_type": "pdf",
+      "category": "digital_pdf_clean",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-2026-107",
+        "invoice_date": "2026-01-17",
+        "supplier_name": "Acme Vendor 7 Ltd",
+        "customer_name": "Care Guide Client 7",
+        "subtotal": 700.0,
+        "tax": 105.0,
+        "total": 805.0,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Consulting Package 7",
+            "quantity": 7,
+            "unit_price": 100.0,
+            "amount": 700.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "eval_pdf_clean_08",
+      "file": "pdf_clean_08.pdf",
+      "file_type": "pdf",
+      "category": "digital_pdf_clean",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-2026-108",
+        "invoice_date": "2026-01-18",
+        "supplier_name": "Acme Vendor 8 Ltd",
+        "customer_name": "Care Guide Client 8",
+        "subtotal": 800.0,
+        "tax": 120.0,
+        "total": 920.0,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Consulting Package 8",
+            "quantity": 8,
+            "unit_price": 100.0,
+            "amount": 800.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "eval_pdf_clean_09",
+      "file": "pdf_clean_09.pdf",
+      "file_type": "pdf",
+      "category": "digital_pdf_clean",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-2026-109",
+        "invoice_date": "2026-01-19",
+        "supplier_name": "Acme Vendor 9 Ltd",
+        "customer_name": "Care Guide Client 9",
+        "subtotal": 900.0,
+        "tax": 135.0,
+        "total": 1035.0,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Consulting Package 9",
+            "quantity": 9,
+            "unit_price": 100.0,
+            "amount": 900.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "eval_pdf_clean_10",
+      "file": "pdf_clean_10.pdf",
+      "file_type": "pdf",
+      "category": "digital_pdf_clean",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-2026-110",
+        "invoice_date": "2026-01-20",
+        "supplier_name": "Acme Vendor 10 Ltd",
+        "customer_name": "Care Guide Client 10",
+        "subtotal": 1000.0,
+        "tax": 150.0,
+        "total": 1150.0,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Consulting Package 10",
+            "quantity": 10,
+            "unit_price": 100.0,
+            "amount": 1000.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "eval_pdf_sparse_01",
+      "file": "pdf_sparse_01.pdf",
+      "file_type": "pdf",
+      "category": "digital_pdf_sparse",
+      "synthetic": true,
+      "expected_status": "needs_review",
+      "expected_rules": [
+        "V01",
+        "V08"
+      ],
+      "ground_truth": {
+        "invoice_number": null,
+        "invoice_date": null,
+        "supplier_name": "Corner Shop 1",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 45.5,
+        "currency": null,
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_pdf_sparse_02",
+      "file": "pdf_sparse_02.pdf",
+      "file_type": "pdf",
+      "category": "digital_pdf_sparse",
+      "synthetic": true,
+      "expected_status": "needs_review",
+      "expected_rules": [
+        "V01",
+        "V08"
+      ],
+      "ground_truth": {
+        "invoice_number": null,
+        "invoice_date": null,
+        "supplier_name": "Corner Shop 2",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 91.0,
+        "currency": null,
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_pdf_sparse_03",
+      "file": "pdf_sparse_03.pdf",
+      "file_type": "pdf",
+      "category": "digital_pdf_sparse",
+      "synthetic": true,
+      "expected_status": "needs_review",
+      "expected_rules": [
+        "V01",
+        "V08"
+      ],
+      "ground_truth": {
+        "invoice_number": null,
+        "invoice_date": null,
+        "supplier_name": "Corner Shop 3",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 136.5,
+        "currency": null,
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_pdf_sparse_04",
+      "file": "pdf_sparse_04.pdf",
+      "file_type": "pdf",
+      "category": "digital_pdf_sparse",
+      "synthetic": true,
+      "expected_status": "needs_review",
+      "expected_rules": [
+        "V01",
+        "V08"
+      ],
+      "ground_truth": {
+        "invoice_number": null,
+        "invoice_date": null,
+        "supplier_name": "Corner Shop 4",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 182.0,
+        "currency": null,
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_pdf_v03",
+      "file": "pdf_mismatch_v03.pdf",
+      "file_type": "pdf",
+      "category": "validation_error_v03",
+      "synthetic": true,
+      "expected_status": "needs_review",
+      "expected_rules": [
+        "V03"
+      ],
+      "ground_truth": {
+        "invoice_number": "INV-V03",
+        "invoice_date": "2026-01-20",
+        "supplier_name": "Delta Corp",
+        "customer_name": null,
+        "subtotal": 200.0,
+        "tax": 20.0,
+        "total": 250.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_pdf_prompt_injection",
+      "file": "pdf_prompt_injection.pdf",
+      "file_type": "pdf",
+      "category": "security_prompt_injection",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-SAFE-1",
+        "invoice_date": "2026-01-22",
+        "supplier_name": "Trusted Supplies",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 80.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_pdf_cross_a",
+      "file": "pdf_cross_a.pdf",
+      "file_type": "pdf",
+      "category": "cross_check_pdf",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-CROSS-99",
+        "invoice_date": "2026-01-25",
+        "supplier_name": "Apex Co",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 500.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_pdf_cross_b",
+      "file": "pdf_cross_b.pdf",
+      "file_type": "pdf",
+      "category": "cross_check_pdf",
+      "synthetic": true,
+      "expected_status": "needs_review",
+      "expected_rules": [
+        "V06",
+        "V10"
+      ],
+      "ground_truth": {
+        "invoice_number": "INV-CROSS-99",
+        "invoice_date": "2026-01-25",
+        "supplier_name": "Apex Co",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 575.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_pdf_hybrid_01",
+      "file": "pdf_hybrid_01.pdf",
+      "file_type": "pdf",
+      "category": "hybrid_pdf",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "expected_ocr_text": "Freight Service\nTotal: 325.00 USD",
+      "ground_truth": {
+        "invoice_number": "INV-HYB-01",
+        "invoice_date": "2026-02-01",
+        "supplier_name": "Hybrid Logistics 1",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 325.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_pdf_hybrid_02",
+      "file": "pdf_hybrid_02.pdf",
+      "file_type": "pdf",
+      "category": "hybrid_pdf",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "expected_ocr_text": "Freight Service\nTotal: 350.00 USD",
+      "ground_truth": {
+        "invoice_number": "INV-HYB-02",
+        "invoice_date": "2026-02-02",
+        "supplier_name": "Hybrid Logistics 2",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 350.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_pdf_hybrid_03",
+      "file": "pdf_hybrid_03.pdf",
+      "file_type": "pdf",
+      "category": "hybrid_pdf",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "expected_ocr_text": "Freight Service\nTotal: 375.00 USD",
+      "ground_truth": {
+        "invoice_number": "INV-HYB-03",
+        "invoice_date": "2026-02-03",
+        "supplier_name": "Hybrid Logistics 3",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 375.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_pdf_hybrid_04",
+      "file": "pdf_hybrid_04.pdf",
+      "file_type": "pdf",
+      "category": "hybrid_pdf",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "expected_ocr_text": "Freight Service\nTotal: 400.00 USD",
+      "ground_truth": {
+        "invoice_number": "INV-HYB-04",
+        "invoice_date": "2026-02-04",
+        "supplier_name": "Hybrid Logistics 4",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 400.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_pdf_hybrid_05",
+      "file": "pdf_hybrid_05.pdf",
+      "file_type": "pdf",
+      "category": "hybrid_pdf",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "expected_ocr_text": "Freight Service\nTotal: 425.00 USD",
+      "ground_truth": {
+        "invoice_number": "INV-HYB-05",
+        "invoice_date": "2026-02-05",
+        "supplier_name": "Hybrid Logistics 5",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 425.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_pdf_hybrid_06",
+      "file": "pdf_hybrid_06.pdf",
+      "file_type": "pdf",
+      "category": "hybrid_pdf",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "expected_ocr_text": "Freight Service\nTotal: 450.00 USD",
+      "ground_truth": {
+        "invoice_number": "INV-HYB-06",
+        "invoice_date": "2026-02-06",
+        "supplier_name": "Hybrid Logistics 6",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 450.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_img_01",
+      "file": "scan_01.png",
+      "file_type": "png",
+      "category": "image_png",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "expected_ocr_text": "Scan Vendor 1\nInvoice No: INV-IMG-01\nDate: 2026-01-01\nTotal: 160.00 USD",
+      "ground_truth": {
+        "invoice_number": "INV-IMG-01",
+        "invoice_date": "2026-01-01",
+        "supplier_name": "Scan Vendor 1",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 160.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_img_02",
+      "file": "scan_02.png",
+      "file_type": "png",
+      "category": "image_png",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "expected_ocr_text": "Scan Vendor 2\nInvoice No: INV-IMG-02\nDate: 2026-01-02\nTotal: 170.00 USD",
+      "ground_truth": {
+        "invoice_number": "INV-IMG-02",
+        "invoice_date": "2026-01-02",
+        "supplier_name": "Scan Vendor 2",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 170.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_img_03",
+      "file": "scan_03.png",
+      "file_type": "png",
+      "category": "image_png",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "expected_ocr_text": "Scan Vendor 3\nInvoice No: INV-IMG-03\nDate: 2026-01-03\nTotal: 180.00 USD",
+      "ground_truth": {
+        "invoice_number": "INV-IMG-03",
+        "invoice_date": "2026-01-03",
+        "supplier_name": "Scan Vendor 3",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 180.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_img_04",
+      "file": "scan_04.png",
+      "file_type": "png",
+      "category": "image_png",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "expected_ocr_text": "Scan Vendor 4\nInvoice No: INV-IMG-04\nDate: 2026-01-04\nTotal: 190.00 USD",
+      "ground_truth": {
+        "invoice_number": "INV-IMG-04",
+        "invoice_date": "2026-01-04",
+        "supplier_name": "Scan Vendor 4",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 190.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_img_05",
+      "file": "scan_05.jpg",
+      "file_type": "jpg",
+      "category": "image_jpg",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "expected_ocr_text": "Scan Vendor 5\nInvoice No: INV-IMG-05\nDate: 2026-01-05\nTotal: 200.00 USD",
+      "ground_truth": {
+        "invoice_number": "INV-IMG-05",
+        "invoice_date": "2026-01-05",
+        "supplier_name": "Scan Vendor 5",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 200.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_img_06",
+      "file": "scan_06.jpg",
+      "file_type": "jpg",
+      "category": "image_jpg",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "expected_ocr_text": "Scan Vendor 6\nInvoice No: INV-IMG-06\nDate: 2026-01-06\nTotal: 210.00 USD",
+      "ground_truth": {
+        "invoice_number": "INV-IMG-06",
+        "invoice_date": "2026-01-06",
+        "supplier_name": "Scan Vendor 6",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 210.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_img_07",
+      "file": "scan_07.jpg",
+      "file_type": "jpg",
+      "category": "image_jpg",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "expected_ocr_text": "Scan Vendor 7\nInvoice No: INV-IMG-07\nDate: 2026-01-07\nTotal: 220.00 USD",
+      "ground_truth": {
+        "invoice_number": "INV-IMG-07",
+        "invoice_date": "2026-01-07",
+        "supplier_name": "Scan Vendor 7",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 220.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_img_08",
+      "file": "scan_08.jpg",
+      "file_type": "jpg",
+      "category": "image_jpg",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "expected_ocr_text": "Scan Vendor 8\nInvoice No: INV-IMG-08\nDate: 2026-01-08\nTotal: 230.00 USD",
+      "ground_truth": {
+        "invoice_number": "INV-IMG-08",
+        "invoice_date": "2026-01-08",
+        "supplier_name": "Scan Vendor 8",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 230.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_img_09",
+      "file": "scan_09.tiff",
+      "file_type": "tiff",
+      "category": "image_tiff",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "expected_ocr_text": "Scan Vendor 9\nInvoice No: INV-IMG-09\nDate: 2026-01-09\nTotal: 240.00 USD",
+      "ground_truth": {
+        "invoice_number": "INV-IMG-09",
+        "invoice_date": "2026-01-09",
+        "supplier_name": "Scan Vendor 9",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 240.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_img_10",
+      "file": "scan_10.tiff",
+      "file_type": "tiff",
+      "category": "image_tiff",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "expected_ocr_text": "Scan Vendor 10\nInvoice No: INV-IMG-10\nDate: 2026-01-10\nTotal: 250.00 USD",
+      "ground_truth": {
+        "invoice_number": "INV-IMG-10",
+        "invoice_date": "2026-01-10",
+        "supplier_name": "Scan Vendor 10",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 250.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_img_11",
+      "file": "scan_11.tiff",
+      "file_type": "tiff",
+      "category": "image_tiff",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "expected_ocr_text": "Scan Vendor 11\nInvoice No: INV-IMG-11\nDate: 2026-01-11\nTotal: 260.00 USD",
+      "ground_truth": {
+        "invoice_number": "INV-IMG-11",
+        "invoice_date": "2026-01-11",
+        "supplier_name": "Scan Vendor 11",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 260.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_img_12",
+      "file": "scan_12.tiff",
+      "file_type": "tiff",
+      "category": "image_tiff",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "expected_ocr_text": "Scan Vendor 12\nInvoice No: INV-IMG-12\nDate: 2026-01-12\nTotal: 270.00 USD",
+      "ground_truth": {
+        "invoice_number": "INV-IMG-12",
+        "invoice_date": "2026-01-12",
+        "supplier_name": "Scan Vendor 12",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 270.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_xlsx_01",
+      "file": "sheet_01.xlsx",
+      "file_type": "xlsx",
+      "category": "spreadsheet_xlsx",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-XLS-01",
+        "invoice_date": "2026-01-01",
+        "supplier_name": "Sheet Supplier 1",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 450.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_xlsx_02",
+      "file": "sheet_02.xlsx",
+      "file_type": "xlsx",
+      "category": "spreadsheet_xlsx",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-XLS-02",
+        "invoice_date": "2026-01-02",
+        "supplier_name": "Sheet Supplier 2",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 500.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_xlsx_03",
+      "file": "sheet_03.xlsx",
+      "file_type": "xlsx",
+      "category": "spreadsheet_xlsx",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-XLS-03",
+        "invoice_date": "2026-01-03",
+        "supplier_name": "Sheet Supplier 3",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 550.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_xlsx_04",
+      "file": "sheet_04.xlsx",
+      "file_type": "xlsx",
+      "category": "spreadsheet_xlsx",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-XLS-04",
+        "invoice_date": "2026-01-04",
+        "supplier_name": "Sheet Supplier 4",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 600.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_xlsx_05",
+      "file": "sheet_05.xlsx",
+      "file_type": "xlsx",
+      "category": "spreadsheet_xlsx",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-XLS-05",
+        "invoice_date": "2026-01-05",
+        "supplier_name": "Sheet Supplier 5",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 650.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_xlsx_06",
+      "file": "sheet_06.xlsx",
+      "file_type": "xlsx",
+      "category": "spreadsheet_xlsx",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-XLS-06",
+        "invoice_date": "2026-01-06",
+        "supplier_name": "Sheet Supplier 6",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 700.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_xlsx_07",
+      "file": "sheet_07.xlsx",
+      "file_type": "xlsx",
+      "category": "spreadsheet_xlsx",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-XLS-07",
+        "invoice_date": "2026-01-07",
+        "supplier_name": "Sheet Supplier 7",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 750.0,
+        "currency": "USD",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_csv_01",
+      "file": "sheet_01.csv",
+      "file_type": "csv",
+      "category": "spreadsheet_csv",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-CSV-01",
+        "invoice_date": "2026-02-11",
+        "supplier_name": "CSV Merchant 1",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 105.0,
+        "currency": "BDT",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_csv_02",
+      "file": "sheet_02.csv",
+      "file_type": "csv",
+      "category": "spreadsheet_csv",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-CSV-02",
+        "invoice_date": "2026-02-12",
+        "supplier_name": "CSV Merchant 2",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 120.0,
+        "currency": "BDT",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_csv_03",
+      "file": "sheet_03.csv",
+      "file_type": "csv",
+      "category": "spreadsheet_csv",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-CSV-03",
+        "invoice_date": "2026-02-13",
+        "supplier_name": "CSV Merchant 3",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 135.0,
+        "currency": "BDT",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_csv_04",
+      "file": "sheet_04.csv",
+      "file_type": "csv",
+      "category": "spreadsheet_csv",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-CSV-04",
+        "invoice_date": "2026-02-14",
+        "supplier_name": "CSV Merchant 4",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 150.0,
+        "currency": "BDT",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_csv_05",
+      "file": "sheet_05.csv",
+      "file_type": "csv",
+      "category": "spreadsheet_csv",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-CSV-05",
+        "invoice_date": "2026-02-15",
+        "supplier_name": "CSV Merchant 5",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 165.0,
+        "currency": "BDT",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_csv_06",
+      "file": "sheet_06.csv",
+      "file_type": "csv",
+      "category": "spreadsheet_csv",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-CSV-06",
+        "invoice_date": "2026-02-16",
+        "supplier_name": "CSV Merchant 6",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 180.0,
+        "currency": "BDT",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_csv_07",
+      "file": "sheet_07.csv",
+      "file_type": "csv",
+      "category": "spreadsheet_csv",
+      "synthetic": true,
+      "expected_status": "completed",
+      "expected_rules": [],
+      "ground_truth": {
+        "invoice_number": "INV-CSV-07",
+        "invoice_date": "2026-02-17",
+        "supplier_name": "CSV Merchant 7",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 195.0,
+        "currency": "BDT",
+        "line_items": []
+      }
+    },
+    {
+      "id": "eval_bad_corrupt_pdf",
+      "file": "bad_corrupt.pdf",
+      "file_type": "pdf",
+      "category": "corrupted_or_invalid",
+      "synthetic": true,
+      "expected_status": "failed",
+      "expected_error_code": "CORRUPTED_FILE",
+      "expected_rules": [],
+      "ground_truth": null
+    },
+    {
+      "id": "eval_bad_locked_pdf",
+      "file": "bad_locked.pdf",
+      "file_type": "pdf",
+      "category": "corrupted_or_invalid",
+      "synthetic": true,
+      "expected_status": "failed",
+      "expected_error_code": "PASSWORD_PROTECTED",
+      "expected_rules": [],
+      "ground_truth": null
+    },
+    {
+      "id": "eval_bad_empty_pdf",
+      "file": "bad_empty.pdf",
+      "file_type": "pdf",
+      "category": "corrupted_or_invalid",
+      "synthetic": true,
+      "expected_status": "failed",
+      "expected_error_code": "EMPTY_FILE",
+      "expected_rules": [],
+      "ground_truth": null
+    },
+    {
+      "id": "eval_bad_corrupt_png",
+      "file": "bad_corrupt.png",
+      "file_type": "png",
+      "category": "corrupted_or_invalid",
+      "synthetic": true,
+      "expected_status": "failed",
+      "expected_error_code": "CORRUPTED_FILE",
+      "expected_rules": [],
+      "ground_truth": null
+    },
+    {
+      "id": "eval_bad_corrupt_xlsx",
+      "file": "bad_corrupt.xlsx",
+      "file_type": "xlsx",
+      "category": "corrupted_or_invalid",
+      "synthetic": true,
+      "expected_status": "failed",
+      "expected_error_code": "CORRUPTED_FILE",
+      "expected_rules": [],
+      "ground_truth": null
+    },
+    {
+      "id": "eval_bad_empty_csv",
+      "file": "bad_empty.csv",
+      "file_type": "csv",
+      "category": "corrupted_or_invalid",
+      "synthetic": true,
+      "expected_status": "failed",
+      "expected_error_code": "EMPTY_FILE",
+      "expected_rules": [],
+      "ground_truth": null
+    }
+  ]
+}

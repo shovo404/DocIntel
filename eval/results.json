@@ -1,0 +1,73 @@
+{
+  "mode": "pipeline",
+  "total_documents": 56,
+  "valid_documents": 50,
+  "valid_document_failures": 0,
+  "valid_success_rate": 1.0,
+  "valid_failure_rate": 0.0,
+  "expected_invalid_documents": 6,
+  "invalid_graceful_rejections": 6,
+  "corrupted_graceful_rate": 1.0,
+  "unexpected_failure_count": 0,
+  "unexpected_failure_rate": 0.0,
+  "field_accuracy": {
+    "invoice_number": 0.84,
+    "invoice_date": 0.94,
+    "supplier_name": 0.9,
+    "customer_name": 1.0,
+    "subtotal": 1.0,
+    "tax": 1.0,
+    "total": 0.84,
+    "currency": 1.0
+  },
+  "null_metrics": {
+    "null_precision": 0.9848,
+    "null_recall": 1.0,
+    "hallucination_rate": 0.0,
+    "gt_null_count": 130,
+    "hallucination_count": 0
+  },
+  "line_item_f1_mean": 0.8,
+  "validation_recall": 1.0,
+  "ocr_cer_mean": 0.1239,
+  "ocr_wer_mean": 0.4657,
+  "latency_by_format": {
+    "csv": {
+      "count": 8,
+      "mean_s": 1.46,
+      "median_s": 1.3761,
+      "p95_s": 2.7511
+    },
+    "jpg": {
+      "count": 4,
+      "mean_s": 2.6594,
+      "median_s": 2.5161,
+      "p95_s": 3.1561
+    },
+    "pdf": {
+      "count": 27,
+      "mean_s": 2.2447,
+      "median_s": 1.7663,
+      "p95_s": 4.7467
+    },
+    "png": {
+      "count": 5,
+      "mean_s": 2.0809,
+      "median_s": 2.5056,
+      "p95_s": 2.6325
+    },
+    "tiff": {
+      "count": 4,
+      "mean_s": 3.9157,
+      "median_s": 3.71,
+      "p95_s": 4.4926
+    },
+    "xlsx": {
+      "count": 8,
+      "mean_s": 1.1927,
+      "median_s": 1.3222,
+      "p95_s": 1.4871
+    }
+  },
+  "failures": []
+}

@@ -1,0 +1,135 @@
+services:
+  mongodb:
+    image: mongodb/mongodb-atlas-local:7.0
+    container_name: docintel-mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+      - mongo_config:/data/configdb
+    healthcheck:
+      test: ["CMD-SHELL", "mongosh --quiet --eval 'db.runCommand({ ping: 1 }).ok' | grep 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+
+  redis:
+    image: redis:7-alpine
+    container_name: docintel-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: docintel-api
+    env_file:
+      - .env
+    environment:
+      - MONGODB_URI=${MONGODB_URI:-mongodb://mongodb:27017/?directConnection=true}
+      - MONGODB_DB=${MONGODB_DB:-doc_intel}
+      - REDIS_URL=redis://redis:6379/0
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/1
+      - LOCAL_STORAGE_PATH=/data/uploads
+    ports:
+      - "8000:8000"
+    volumes:
+      - file_storage:/data/uploads
+      - ./eval:/app/eval
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/api/v1/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000
+
+  worker-ocr:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: docintel-worker-ocr
+    env_file:
+      - .env
+    environment:
+      - MONGODB_URI=${MONGODB_URI:-mongodb://mongodb:27017/?directConnection=true}
+      - MONGODB_DB=${MONGODB_DB:-doc_intel}
+      - REDIS_URL=redis://redis:6379/0
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/1
+      - LOCAL_STORAGE_PATH=/data/uploads
+    volumes:
+      - file_storage:/data/uploads
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    command: celery -A workers.celery_app worker -Q ocr_queue,default --loglevel=info --concurrency=2
+
+  worker-ai:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: docintel-worker-ai
+    env_file:
+      - .env
+    environment:
+      - MONGODB_URI=${MONGODB_URI:-mongodb://mongodb:27017/?directConnection=true}
+      - MONGODB_DB=${MONGODB_DB:-doc_intel}
+      - REDIS_URL=redis://redis:6379/0
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/1
+      - LOCAL_STORAGE_PATH=/data/uploads
+    volumes:
+      - file_storage:/data/uploads
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    command: celery -A workers.celery_app worker -Q ai_queue --loglevel=info --concurrency=4
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: docintel-frontend
+    env_file:
+      - .env
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_API_BASE_URL=/api/v1
+      - VITE_PROXY_TARGET=http://api:8000
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:5173/"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    depends_on:
+      api:
+        condition: service_healthy
+    command: npm run dev -- --host 0.0.0.0 --port 5173
+
+volumes:
+  mongo_data:
+  mongo_config:
+  redis_data:
+  file_storage:

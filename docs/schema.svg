@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" width="1120" height="640" font-family="Inter, Segoe UI, sans-serif">
+  <rect width="1120" height="640" fill="#0b1120"/>
+  <text x="560" y="36" fill="#f1f5f9" font-size="20" font-weight="700" text-anchor="middle">MongoDB Collections &amp; Index Schema</text>
+
+  <!-- documents -->
+  <rect x="40" y="70" width="290" height="190" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="185" y="96" fill="#7dd3fc" font-size="14" font-weight="700" text-anchor="middle">documents</text>
+  <text x="55" y="122" fill="#e2e8f0" font-size="12">_id (PK UUID), filename, file_type</text>
+  <text x="55" y="142" fill="#e2e8f0" font-size="12">sha256 (UNIQUE), storage_path, size_bytes</text>
+  <text x="55" y="162" fill="#e2e8f0" font-size="12">status (IDX), current_stage, progress</text>
+  <text x="55" y="182" fill="#e2e8f0" font-size="12">page_count, pages_done, error{code,msg}</text>
+  <text x="55" y="202" fill="#e2e8f0" font-size="12">current_extraction_id, uploaded_by</text>
+  <text x="55" y="222" fill="#94a3b8" font-size="12">created_at (IDX DESC), updated_at</text>
+
+  <!-- document_pages -->
+  <rect x="390" y="70" width="320" height="150" rx="8" fill="#1e293b" stroke="#22c55e" stroke-width="2"/>
+  <text x="550" y="96" fill="#86efac" font-size="14" font-weight="700" text-anchor="middle">document_pages</text>
+  <text x="405" y="122" fill="#e2e8f0" font-size="12">_id, document_id (FK), page_no</text>
+  <text x="405" y="142" fill="#e2e8f0" font-size="12">UNIQUE(document_id, page_no)</text>
+  <text x="405" y="162" fill="#e2e8f0" font-size="12">text (TEXT IDX + Atlas Search IDX)</text>
+  <text x="405" y="182" fill="#e2e8f0" font-size="12">ocr_used, ocr_confidence, needs_ocr</text>
+
+  <!-- chunks -->
+  <rect x="770" y="70" width="310" height="150" rx="8" fill="#1e293b" stroke="#a855f7" stroke-width="2"/>
+  <text x="925" y="96" fill="#d8b4fe" font-size="14" font-weight="700" text-anchor="middle">chunks</text>
+  <text x="785" y="122" fill="#e2e8f0" font-size="12">_id, document_id (IDX), page_no</text>
+  <text x="785" y="142" fill="#e2e8f0" font-size="12">chunk_index, chunk_text</text>
+  <text x="785" y="162" fill="#e2e8f0" font-size="12">embedding: float[] (Vector Search cosine)</text>
+  <text x="785" y="182" fill="#94a3b8" font-size="12">NumPy cosine fallback when non-Atlas</text>
+
+  <!-- extractions -->
+  <rect x="40" y="300" width="350" height="210" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+  <text x="215" y="326" fill="#fcd34d" font-size="14" font-weight="700" text-anchor="middle">extractions (Versioned)</text>
+  <text x="55" y="352" fill="#e2e8f0" font-size="12">_id (PK), document_id (IDX), version, is_current</text>
+  <text x="55" y="372" fill="#e2e8f0" font-size="12">PARTIAL UNIQUE(document_id, is_current=true)</text>
+  <text x="55" y="392" fill="#e2e8f0" font-size="12">COMPOUND IDX(supplier_name, invoice_number)</text>
+  <text x="55" y="412" fill="#e2e8f0" font-size="12">invoice_date, customer_name, currency, source</text>
+  <text x="55" y="432" fill="#e2e8f0" font-size="12">subtotal, tax, total (Decimal128)</text>
+  <text x="55" y="452" fill="#e2e8f0" font-size="12">line_items[], field_confidence{}, source_evidence{}</text>
+  <text x="55" y="472" fill="#94a3b8" font-size="12">uncertain_fields[], model_name, prompt_version</text>
+
+  <!-- validation_errors -->
+  <rect x="440" y="265" width="300" height="150" rx="8" fill="#1e293b" stroke="#ef4444" stroke-width="2"/>
+  <text x="590" y="291" fill="#fca5a5" font-size="14" font-weight="700" text-anchor="middle">validation_errors</text>
+  <text x="455" y="317" fill="#e2e8f0" font-size="12">_id, document_id (IDX), extraction_id (IDX)</text>
+  <text x="455" y="337" fill="#e2e8f0" font-size="12">rule_id (V01-V11), severity (error|warning)</text>
+  <text x="455" y="357" fill="#e2e8f0" font-size="12">field, message, expected, actual</text>
+  <text x="455" y="377" fill="#e2e8f0" font-size="12">resolved (bool), created_at</text>
+
+  <!-- corrections -->
+  <rect x="440" y="440" width="300" height="130" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="590" y="466" fill="#7dd3fc" font-size="14" font-weight="700" text-anchor="middle">corrections (Audit Trail)</text>
+  <text x="455" y="492" fill="#e2e8f0" font-size="12">_id, extraction_id (IDX)</text>
+  <text x="455" y="512" fill="#e2e8f0" font-size="12">field, old_value, new_value</text>
+  <text x="455" y="532" fill="#e2e8f0" font-size="12">corrected_by, created_at</text>
+
+  <!-- spreadsheet_rows + processing_history + users + dlq -->
+  <rect x="780" y="265" width="300" height="130" rx="8" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/>
+  <text x="930" y="291" fill="#f1f5f9" font-size="14" font-weight="700" text-anchor="middle">spreadsheet_rows</text>
+  <text x="795" y="317" fill="#e2e8f0" font-size="12">_id, document_id (IDX)</text>
+  <text x="795" y="337" fill="#e2e8f0" font-size="12">sheet_name, row_no, data{}</text>
+  <text x="795" y="357" fill="#94a3b8" font-size="12">Used by V11 PDF-Excel cross-check</text>
+
+  <rect x="780" y="420" width="300" height="150" rx="8" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/>
+  <text x="930" y="446" fill="#f1f5f9" font-size="14" font-weight="700" text-anchor="middle">Support Collections</text>
+  <text x="795" y="472" fill="#e2e8f0" font-size="12">processing_history (document_id, stage, ms)</text>
+  <text x="795" y="494" fill="#e2e8f0" font-size="12">users (email UNIQUE, password_hash, role)</text>
+  <text x="795" y="516" fill="#e2e8f0" font-size="12">dead_letter_jobs (document_id, attempts)</text>
+</svg>
